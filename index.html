@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookMyShow – M-Ticket | IND vs SL 3rd ODI</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      /* Prevent text selection & copying */
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    body {
+      background-color: #141417;
+      color: #e4e4e7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px 12px;
+    }
+
+    .ticket-card {
+      width: 100%;
+      max-width: 400px;
+      background-color: #1f2024;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #2e2f36;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .brand-bar {
+      background-color: #191a1e;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #2e2f36;
+    }
+
+    .brand-logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: #ffffff;
+    }
+
+    .brand-logo span {
+      background-color: #eb4e62;
+      color: #ffffff;
+      padding: 1px 4px;
+      border-radius: 3px;
+      margin: 0 1px;
+    }
+
+    .status-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: #4ade80;
+      background: rgba(74, 222, 128, 0.12);
+      padding: 4px 9px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .match-banner {
+      background: linear-gradient(135deg, #0b192c 0%, #1d4ed8 60%, #0f172a 100%);
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid #2e2f36;
+    }
+
+    .series-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #93c5fd;
+      margin-bottom: 6px;
+    }
+
+    .match-title {
+      font-size: 22px;
+      font-weight: 900;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .match-meta {
+      font-size: 13px;
+      color: #e2e8f0;
+      line-height: 1.4;
+    }
+
+    .qr-section {
+      padding: 22px 20px;
+      text-align: center;
+    }
+
+    .booking-label {
+      font-size: 11px;
+      letter-spacing: 1px;
+      color: #9ca3af;
+      margin-bottom: 4px;
+    }
+
+    .booking-id {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .qr-wrapper {
+      background: #ffffff;
+      padding: 12px;
+      border-radius: 12px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .qr-wrapper img {
+      width: 210px;
+      height: 210px;
+      display: block;
+      /* Prevent dragging or long-pressing the QR image */
+      pointer-events: none;
+      -webkit-user-drag: none;
+    }
+
+    .scan-hint {
+      font-size: 12px;
+      color: #9ca3af;
+    }
+
+    .details-box {
+      margin: 0 20px 20px;
+      background-color: #18191c;
+      border: 1px solid #2e2f36;
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .detail-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .detail-key {
+      color: #9ca3af;
+      flex-shrink: 0;
+    }
+
+    .detail-val {
+      color: #f4f4f5;
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .footer-note {
+      border-top: 1px dashed #383a42;
+      padding: 14px 20px;
+      font-size: 11px;
+      color: #71717a;
+      text-align: center;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" ondragstart="return false;" onselectstart="return false;">
+
+  <div class="ticket-card">
+    <div class="brand-bar">
+      <div class="brand-logo">book<span>my</span>show</div>
+      <div class="status-badge">M-Ticket</div>
+    </div>
+
+    <div class="match-banner">
+      <div class="series-tag">Sri Lanka Tour of India • 2026</div>
+      <div class="match-title">India vs Sri Lanka – 3rd ODI</div>
+      <div class="match-meta">
+        Sat, 19 Dec 2026 • 2:00 PM IST<br/>
+        Narendra Modi Stadium, Motera, Ahmedabad
+      </div>
+    </div>
+
+    <div class="qr-section">
+      <div class="booking-label">BOOKING ID</div>
+      <div class="booking-id">WXYZ847291</div>
+
+      <div class="qr-wrapper">
+        <!-- Upload your QR image renamed to qr.png in the same GitHub folder -->
+        <img src="qr.png" alt="Ticket QR Code" draggable="false" />
+      </div>
+
+      <div class="scan-hint">Show this QR code at the entry gate</div>
+    </div>
+
+    <div class="details-box">
+      <div class="detail-row">
+        <span class="detail-key">Category</span>
+        <span class="detail-val">Block B5 Partial View EB</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-key">Seat(s)</span>
+        <span class="detail-val">3-8, 3-7, 3-6, 3-5 (4 Tickets)</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-key">Delivery</span>
+        <span class="detail-val">26 B LIG DDA Flats, Rajouri Garden, New Delhi 110027</span>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      Please carry a valid government photo ID along with this M-Ticket. Gates open 2 hours before match start.
+    </div>
+  </div>
+
+  <script>
+    // Block common right-click, inspect, save, and copy shortcuts
+    document.addEventListener("contextmenu", function (e) {
+      e.preventDefault();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (
+        e.key === "F12" ||
+        (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key.toUpperCase())) ||
+        (e.ctrlKey && ["U", "S", "C", "A"].includes(e.key.toUpperCase())) ||
+        (e.metaKey && ["U", "S", "C", "A"].includes(e.key.toUpperCase()))
+      ) {
+        e.preventDefault();
+      }
+    });
+  </script>
+
+</body>
+</html>
